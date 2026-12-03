@@ -24,6 +24,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryaanpanwar50/REPO/output/pacman-contribution-graph-dark.svg" />
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/aryaanpanwar50/REPO/output/pacman-contribution-graph.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryaanpanwar50/aryaanpanwar50/output/pacman-contribution-graph-dark.svg" />
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/aryaanpanwar50/aryaanpanwar50/output/pacman-contribution-graph.svg" />
 </picture>
